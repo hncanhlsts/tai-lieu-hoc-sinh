@@ -8,6 +8,7 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 15](Ky-Su-Nhi/Tuan-15-DenQuaDuong/)
 - [Tuần 16](Ky-Su-Nhi/Tuan-16-HenGioChinhDuoc/)
 - [Tuần 16](Ky-Su-Nhi/Tuan-16-XucXacHongNgoai/)
+- [Tuần 18 · Sound Bit - Vỗ tay bật đèn và máy theo dõi tiếng ồn lớp học](Ky-Su-Nhi/Tuan-18-MayTheoDoiTiengOn/)
 
 ## [Nghiên cứu khoa học lớp 8](NCKH-8/)
 - [Tuần 15 · Khắc phục lỗi và Báo cáo sản phẩm lần 2](NCKH-8/Tuan-15/)
