@@ -16,3 +16,7 @@
 - [T17_Bai2_PhiThuyenNhatSao_HS.sb3](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-17-ThucHanhTongHop/T17_Bai2_PhiThuyenNhatSao_HS.sb3)
 - [T17_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-17-ThucHanhTongHop/T17_BaiLam_HS.zip)
 - [Tin6_T17_ThucHanhTongHop_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-17-ThucHanhTongHop/Tin6_T17_ThucHanhTongHop_TaiLieuHocSinh.docx)
+
+## Tuần 18 · Thực hành nâng cao
+- [T18_GauHungMat_HS.sb3](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-18-ThucHanhNangCao/T18_GauHungMat_HS.sb3)
+- [Tin6_T18_GauHungMat_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-18-ThucHanhNangCao/Tin6_T18_GauHungMat_TaiLieuHocSinh.docx)
