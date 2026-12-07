@@ -31,3 +31,11 @@
 - [KSN18_Bai4_MayTheoDoiTiengOn.hex](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-18-MayTheoDoiTiengOn/KSN18_Bai4_MayTheoDoiTiengOn.hex)
 - [KSN_T18_MayTheoDoiTiengOn_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-18-MayTheoDoiTiengOn/KSN_T18_MayTheoDoiTiengOn_TaiLieuHocSinh.docx)
 - [KSN_T18_TiengOn_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-18-MayTheoDoiTiengOn/KSN_T18_TiengOn_BaiLam_HS.zip)
+
+## Tuần 19 · Động cơ DC - Vòng quay may mắn và quạt bật bằng âm thanh
+- [KSN19_Bai1_ChayThuDongCo.hex](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN19_Bai1_ChayThuDongCo.hex)
+- [KSN19_Bai2_NumChinhTocDo.hex](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN19_Bai2_NumChinhTocDo.hex)
+- [KSN19_Bai3_VongQuayMayMan.hex](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN19_Bai3_VongQuayMayMan.hex)
+- [KSN19_Bai4_QuatBatBangAmThanh.hex](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN19_Bai4_QuatBatBangAmThanh.hex)
+- [KSN_T19_QuatAmThanh_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN_T19_QuatAmThanh_BaiLam_HS.zip)
+- [KSN_T19_QuatBatBangAmThanh_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/KSN_T19_QuatBatBangAmThanh_TaiLieuHocSinh.docx)
