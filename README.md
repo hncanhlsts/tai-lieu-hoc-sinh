@@ -19,6 +19,8 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 15 · Trạng thái nhân vật bằng Page: Boss nhiều giai đoạn](Thiet-Ke-Game/Tuan-15-BossNhieuGiaiDoan/)
 - [Tuần 17 · Ôn tập cuối kì: Từ luật Kodu đến game hoàn chỉnh](Thiet-Ke-Game/Tuan-17-OnTapCuoiKi/)
 - [Tuần 18 · Kiểm tra thực hành cuối kì: Thiết kế game Kodu hoàn chỉnh](Thiet-Ke-Game/Tuan-18-KiemTraCuoiKi/)
+- [Tuần 19 · Chữa bài kiểm tra: Bác sĩ game Kodu](Thiet-Ke-Game/Tuan-19-ChuaBaiKiemTra/)
+- [Tuần 20 · Mở rộng game: Kodu bản 2.0](Thiet-Ke-Game/Tuan-20-MoRongGame/)
 
 ## [Tin học 10](Tin-10/)
 - [Tuần 15 · Luyện tập vòng lặp trên danh sách](Tin-10/Tuan-15-LuyenTapDanhSach/)

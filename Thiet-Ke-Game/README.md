@@ -16,3 +16,11 @@
 ## Tuần 18 · Kiểm tra thực hành cuối kì: Thiết kế game Kodu hoàn chỉnh
 - [T18_PhieuDuThi_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-18-KiemTraCuoiKi/T18_PhieuDuThi_HS.docx)
 - [ThietKeGame_T18_KiemTraCuoiKi_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-18-KiemTraCuoiKi/ThietKeGame_T18_KiemTraCuoiKi_TaiLieuHocSinh.docx)
+
+## Tuần 19 · Chữa bài kiểm tra: Bác sĩ game Kodu
+- [T19_PhieuChuaBai_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-19-ChuaBaiKiemTra/T19_PhieuChuaBai_HS.docx)
+- [ThietKeGame_T19_ChuaBaiKiemTra_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-19-ChuaBaiKiemTra/ThietKeGame_T19_ChuaBaiKiemTra_TaiLieuHocSinh.docx)
+
+## Tuần 20 · Mở rộng game: Kodu bản 2.0
+- [T20_ThucDonNangCap_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-20-MoRongGame/T20_ThucDonNangCap_HS.docx)
+- [ThietKeGame_T20_MoRongGame_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Thiet-Ke-Game/Tuan-20-MoRongGame/ThietKeGame_T20_MoRongGame_TaiLieuHocSinh.docx)
