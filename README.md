@@ -29,6 +29,7 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 ## [Tin học 11](Tin-11/)
 - [Luyện tập 8 dạng bài thi - Lập trình hướng đối tượng](Tin-11/OnTap-CuoiKi1/)
 - [Tuần 15 · Ôn tập Kế thừa và Đa hình - Giới thiệu Đóng gói](Tin-11/Tuan-15-OnTap-DongGoi/)
+- [Tuần 21 · Pandas - Đọc và khám phá bảng dữ liệu 30.000 dòng](Tin-11/Tuan-21-DocKhamPhaDuLieu/)
 
 ## [Tin học 6](Tin-6/)
 - [Tuần 15 · Ôn tập tổng hợp Scratch - Khối lệnh cơ bản và khối lệnh cốt lõi](Tin-6/Tuan-15-OnTapScratch/)
