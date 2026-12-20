@@ -10,6 +10,7 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 16](Ky-Su-Nhi/Tuan-16-XucXacHongNgoai/)
 - [Tuần 18 · Sound Bit - Vỗ tay bật đèn và máy theo dõi tiếng ồn lớp học](Ky-Su-Nhi/Tuan-18-MayTheoDoiTiengOn/)
 - [Tuần 19 · Động cơ DC - Vòng quay may mắn và quạt bật bằng âm thanh](Ky-Su-Nhi/Tuan-19-QuatBatBangAmThanh/)
+- [Tuần 21 · Servo - Máy đếm nhịp và thủ môn đá luân lưu](Ky-Su-Nhi/Tuan-21-ThuMonDaLuanLuu/)
 
 ## [Nghiên cứu khoa học lớp 8](NCKH-8/)
 - [Tuần 15 · Khắc phục lỗi và Báo cáo sản phẩm lần 2](NCKH-8/Tuan-15/)
