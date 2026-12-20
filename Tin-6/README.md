@@ -20,3 +20,9 @@
 ## Tuần 18 · Thực hành nâng cao
 - [T18_GauHungMat_HS.sb3](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-18-ThucHanhNangCao/T18_GauHungMat_HS.sb3)
 - [Tin6_T18_GauHungMat_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-18-ThucHanhNangCao/Tin6_T18_GauHungMat_TaiLieuHocSinh.docx)
+
+## Tuần 21 · Làm quen với Word
+- [T21_Phieu01_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-21-LamQuenWord/T21_Phieu01_HS.docx)
+- [T21_SuaLoi_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-21-LamQuenWord/T21_SuaLoi_HS.docx)
+- [T21_TH01_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-21-LamQuenWord/T21_TH01_HS.docx)
+- [T21_TaiLieuHocTap_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-6/Tuan-21-LamQuenWord/T21_TaiLieuHocTap_HS.docx)
