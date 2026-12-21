@@ -26,6 +26,7 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 ## [Tin học 10](Tin-10/)
 - [Tuần 15 · Luyện tập vòng lặp trên danh sách](Tin-10/Tuan-15-LuyenTapDanhSach/)
 - [Tuần 16 · Ôn tập cuối kì 1](Tin-10/Tuan-16-OnTapCuoiKi1/)
+- [Tuần 21 · Xâu kí tự](Tin-10/Tuan-21-XauKiTu/)
 
 ## [Tin học 11](Tin-11/)
 - [Luyện tập 8 dạng bài thi - Lập trình hướng đối tượng](Tin-11/OnTap-CuoiKi1/)

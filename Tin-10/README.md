@@ -7,3 +7,7 @@
 ## Tuần 16 · Ôn tập cuối kì 1
 - [OnTap_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-16-OnTapCuoiKi1/OnTap_BaiLam_HS.zip)
 - [Tin10_OnTap_CuoiKi1_HS.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-16-OnTapCuoiKi1/Tin10_OnTap_CuoiKi1_HS.docx)
+
+## Tuần 21 · Xâu kí tự
+- [T21_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-21-XauKiTu/T21_BaiLam_HS.zip)
+- [Tin10_T21_XauKiTu_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-21-XauKiTu/Tin10_T21_XauKiTu_TaiLieuHocSinh.docx)
