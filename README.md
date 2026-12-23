@@ -22,6 +22,7 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 18 · Kiểm tra thực hành cuối kì: Thiết kế game Kodu hoàn chỉnh](Thiet-Ke-Game/Tuan-18-KiemTraCuoiKi/)
 - [Tuần 19 · Chữa bài kiểm tra: Bác sĩ game Kodu](Thiet-Ke-Game/Tuan-19-ChuaBaiKiemTra/)
 - [Tuần 20 · Mở rộng game: Kodu bản 2.0](Thiet-Ke-Game/Tuan-20-MoRongGame/)
+- [Tuần 21 · Minecraft Education · Buổi 1 · Làm quen và quy tắc thế giới chung](Thiet-Ke-Game/Tuan-21-LamQuenMinecraft/)
 
 ## [Tin học 10](Tin-10/)
 - [Tuần 15 · Luyện tập vòng lặp trên danh sách](Tin-10/Tuan-15-LuyenTapDanhSach/)
