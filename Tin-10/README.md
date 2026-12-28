@@ -11,3 +11,7 @@
 ## Tuần 21 · Xâu kí tự
 - [T21_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-21-XauKiTu/T21_BaiLam_HS.zip)
 - [Tin10_T21_XauKiTu_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-21-XauKiTu/Tin10_T21_XauKiTu_TaiLieuHocSinh.docx)
+
+## Tuần 22 · Luyện tập tổng hợp xâu và danh sách
+- [T22_BaiLam_HS.zip](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-22-LuyenTapXauDanhSach/T22_BaiLam_HS.zip)
+- [Tin10_T22_LuyenTapXauDanhSach_TaiLieuHocSinh.docx](https://github.com/hncanhlsts/tai-lieu-hoc-sinh/raw/main/Tin-10/Tuan-22-LuyenTapXauDanhSach/Tin10_T22_LuyenTapXauDanhSach_TaiLieuHocSinh.docx)
