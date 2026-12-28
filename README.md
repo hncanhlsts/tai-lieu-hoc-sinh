@@ -40,3 +40,4 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 17 · Tuần 17 · Thực hành tổng hợp](Tin-6/Tuan-17-ThucHanhTongHop/)
 - [Tuần 18 · Thực hành nâng cao](Tin-6/Tuan-18-ThucHanhNangCao/)
 - [Tuần 21 · Làm quen với Word](Tin-6/Tuan-21-LamQuenWord/)
+- [Tuần 22 · Định dạng kí tự và đoạn văn](Tin-6/Tuan-22-DinhDangVanBan/)
