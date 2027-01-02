@@ -43,3 +43,4 @@ Kho này không chứa lời giải hay tài liệu dành cho giáo viên.
 - [Tuần 18 · Thực hành nâng cao](Tin-6/Tuan-18-ThucHanhNangCao/)
 - [Tuần 21 · Làm quen với Word](Tin-6/Tuan-21-LamQuenWord/)
 - [Tuần 22 · Định dạng kí tự và đoạn văn](Tin-6/Tuan-22-DinhDangVanBan/)
+- [Tuần 23 · Microsoft Word - Thụt lề Tab danh sách và mục lục](Tin-6/Tuan-23-DanhSachMucLuc/)
